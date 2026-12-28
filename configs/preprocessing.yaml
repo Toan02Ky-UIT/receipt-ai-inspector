@@ -1,0 +1,5 @@
+# Preprocessing configuration for Receipt AI Inspector (Phase 1)
+blur_threshold: 100.0
+target_width: 800
+min_angle: 1.0
+max_angle: 15.0

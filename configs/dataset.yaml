@@ -1,0 +1,11 @@
+path: data/processed/cord_yolo
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+  0: item_name
+  1: item_qty
+  2: item_price
+  3: subtotal_tax
+  4: total_price

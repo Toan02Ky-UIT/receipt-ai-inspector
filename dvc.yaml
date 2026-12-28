@@ -1,0 +1,8 @@
+stages:
+  prepare_data:
+    cmd: python src/data/prepare_cord.py
+    deps:
+      - src/data/prepare_cord.py
+    outs:
+      - data/processed/cord_yolo
+      - data/processed/eda_summary.json
